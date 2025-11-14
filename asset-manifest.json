@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/my-map-app/static/css/main.79abd131.css",
+    "main.js": "/my-map-app/static/js/main.de4e7723.js",
+    "static/js/453.3a0795d0.chunk.js": "/my-map-app/static/js/453.3a0795d0.chunk.js",
+    "index.html": "/my-map-app/index.html",
+    "main.79abd131.css.map": "/my-map-app/static/css/main.79abd131.css.map",
+    "main.de4e7723.js.map": "/my-map-app/static/js/main.de4e7723.js.map",
+    "453.3a0795d0.chunk.js.map": "/my-map-app/static/js/453.3a0795d0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.79abd131.css",
+    "static/js/main.de4e7723.js"
+  ]
+}
